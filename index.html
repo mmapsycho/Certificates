@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Courses and certificates</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@600&family=Source+Sans+3:wght@400;600&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><h1 id="name"></h1><p id="heading"></p></header>
+<div id="list">Loading certificates…</div>
+</main>
+<script>
+const el=(t,txt)=>{const e=document.createElement(t);if(txt)e.textContent=txt;return e};
+fetch('courses.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ document.getElementById('name').textContent=d.name;
+ document.getElementById('heading').textContent=d.heading;
+ document.title=d.name+': '+d.heading;
+ const list=document.getElementById('list');list.textContent='';
+ for(const c of d.courses){
+  const a=el('article');a.append(el('h2',c.title),el('p',[c.provider,c.date].filter(Boolean).join(', ')));
+  if(c.image){const f=el('figure'),l=el('a'),i=el('img');l.href=i.src=c.image;i.alt='Certificate: '+c.title;i.loading='lazy';l.append(i);f.append(l);a.append(f)}
+  list.append(a);
+ }
+}).catch(()=>document.getElementById('list').textContent='Could not load the certificates. Refresh the page.');
+</script></body></html>

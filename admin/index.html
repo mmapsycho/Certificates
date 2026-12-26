@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Admin</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@600&family=Source+Sans+3:wght@400;600&display=swap"><link rel="stylesheet" href="../style.css"></head>
+<body><main>
+<header><h1>Edit certificates</h1><p><a href="../">View site</a></p></header>
+<section id="login" class="card">
+<label>GitHub username<input id="owner"></label>
+<label>Repository name<input id="repo"></label>
+<label>Access token<input id="token" type="password"></label>
+<label><input id="keep" type="checkbox">Remember me on this device</label><br>
+<button class="primary" id="go">Log in</button>
+</section>
+<section id="editor" hidden>
+<label class="card" style="display:block">Your name<input id="name">Page subtitle<input id="heading"></label>
+<div id="list"></div>
+<div id="bar"><button id="add">Add course</button><button class="primary" id="save">Save changes</button><button id="out">Log out</button></div>
+</section>
+<p id="msg" role="status"></p>
+</main>
+<script src="admin.js"></script></body></html>

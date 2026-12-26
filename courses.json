@@ -1,0 +1,66 @@
+{
+  "name": "Bola Bahaa Boshra Behnam",
+  "heading": "Courses and certificates",
+  "courses": [
+    {
+      "title": "Application of cupping and moxibustion",
+      "provider": "Egyptian Chinese University",
+      "date": "Aug 2021",
+      "image": ""
+    },
+    {
+      "title": "Clinical sensory integration intervention workshop",
+      "provider": "Egyptian Chinese University",
+      "date": "May 2025",
+      "image": "images/sensory-integration.jpg"
+    },
+    {
+      "title": "First aid",
+      "provider": "Egyptian Red Crescent Society",
+      "date": "Feb 2026",
+      "image": "images/first-aid.jpg"
+    },
+    {
+      "title": "Fundamentals of fire cupping",
+      "provider": "Niel Asher Education",
+      "date": "Dec 2026",
+      "image": "images/fire-cupping.jpg"
+    },
+    {
+      "title": "ACL rehabilitation",
+      "provider": "AIMS Academy",
+      "date": "April 2025",
+      "image": "images/acl.jpg"
+    },
+    {
+      "title": "OMTA",
+      "provider": "Prime Physio UK",
+      "date": "May 2025",
+      "image": "images/omta.jpg"
+    },
+    {
+      "title": "Mulligan: upper limb",
+      "provider": "Dr. Ahmed Hefny",
+      "date": "October 2026",
+      "image": "images/mulligan-upper.jpg"
+    },
+    {
+      "title": "Chiropractic and spine manipulation workshop",
+      "provider": "Egyptian Chinese University",
+      "date": "May 2025",
+      "image": "images/chiropractic.jpg"
+    },
+    {
+      "title": "Cervical radiculopathy evidence based management workshop",
+      "provider": "AIMS Academy",
+      "date": "Aug 2025",
+      "image": "images/cervical.jpg"
+    },
+    {
+      "title": "Mulligan: lower limb",
+      "provider": "Dr. Ahmed Hefny",
+      "date": "November 2026",
+      "image": "images/mulligan-lower.jpg"
+    }
+  ]
+}
